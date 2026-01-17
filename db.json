@@ -1,0 +1,30 @@
+{
+  "blogs": [
+    {
+      "id": "1288",
+      "title": "How AI Is Transforming Banking",
+      "category": [
+        "FINANCE",
+        "AI",
+        "TECH"
+      ],
+      "description": "An overview of how artificial intelligence is reshaping banking operations, customer experience, and risk management.\n",
+      "content": "Artificial Intelligence is playing a major role in modern banking.\n\nBanks are using AI for fraud detection, personalized recommendations, chatbots, and credit scoring.\n\nMachine learning models analyze customer behavior to improve services and reduce operational costs.\n\nAs AI adoption increases, ethical considerations and data security remain important challenges.\n",
+      "coverImage": "https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg",
+      "date": "2026-01-17T06:57:56.610Z"
+    },
+    {
+      "id": "b152",
+      "title": "The Rise of Digital Lending Platforms",
+      "category": [
+        "FINTECH",
+        "STARTUPS",
+        "FINANCE"
+      ],
+      "description": "Digital lending platforms are transforming how individuals and small businesses access credit with faster approvals and data-driven decisions.\n",
+      "content": "Digital lending platforms have gained popularity due to their speed and accessibility.\n\nBy leveraging alternative data such as transaction history and digital footprints, lenders can assess creditworthiness more accurately.\n\nThese platforms reduce paperwork, improve transparency, and provide better customer experiences.\n\nHowever, regulatory compliance and data privacy remain key challenges in the digital lending ecosystem.\n",
+      "coverImage": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg",
+      "date": "2026-01-17T06:59:43.377Z"
+    }
+  ]
+}

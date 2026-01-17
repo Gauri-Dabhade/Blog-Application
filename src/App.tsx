@@ -1,26 +1,25 @@
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import { useState } from "react";
+import BlogList from "./components/BlogList";
+import BlogDetails from "./components/BlogDetails";
+import CreateBlogForm from "./components/CreateBlogForm";
 
-function App() {
+export default function App() {
+  const [selectedBlogId, setSelectedBlogId] = useState<number | null>(null);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 p-6">
+      <div className="max-w-7xl mx-auto grid grid-cols-3 gap-6">
+        {/* Left Panel */}
+        <div className="col-span-1 space-y-6">
+          <CreateBlogForm />
+          <BlogList onSelect={setSelectedBlogId} />
+        </div>
+
+        {/* Right Panel */}
+        <div className="col-span-2 bg-white p-6 rounded-lg shadow">
+          <BlogDetails blogId={selectedBlogId} />
+        </div>
+      </div>
     </div>
   );
 }
-
-export default App;
